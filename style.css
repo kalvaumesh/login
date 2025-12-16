@@ -1,0 +1,42 @@
+.textBox{
+    width: 250px;
+    border: none;
+    border-bottom: 1px solid  black;
+}
+.textBox:focus{
+    outline: none;
+    border-bottom: 2px solid black;
+}
+button{
+    width: 250px;
+    text-align: center;
+   
+    background-color: blueviolet;
+    color: white;
+    overflow: hidden;
+}
+.container{
+    width: 250px;
+    height: 300px;
+   overflow: hidden;
+    border: 1px solid black;
+    border-radius: 10px;
+    margin-top: 100px;
+    margin-left: 450px;
+    box-shadow: 10px 20px 10px rgb(239, 220, 220);
+    
+
+}
+.details{
+    padding-top: 10px;
+    padding-left: 50px;
+    margin-top: 20px;
+    padding-right: 50px;
+}
+h2{
+    text-align: center;
+}
+.pass{
+    text-align: right;
+    font-size: small;
+}
